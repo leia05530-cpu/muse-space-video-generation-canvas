@@ -1,0 +1,8 @@
+{
+  "description": "A video generation canvas app with left tool modules, a central infinite canvas for creating image and video nodes and uploading media, a right AI agent panel that controls canvas content, and a top token balance display.",
+  "entry": "client/dist/index.html",
+  "name": "视频生成画布",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "shi-pin-sheng-cheng-hua-bu-2"
+}
